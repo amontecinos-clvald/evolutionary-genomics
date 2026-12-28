@@ -1,0 +1,6 @@
+{
+  "seed": 803127,
+  "D": "fixed synthetic site patterns, not simulated introgression",
+  "codon": "synthetic single-base codon changes with asymmetric mutation probabilities; not a calibrated substitution model",
+  "PSMC": "msprime bottleneck model if available; one realization"
+}

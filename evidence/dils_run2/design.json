@@ -1,0 +1,30 @@
+{
+  "scenario": "AM",
+  "synthetic": true,
+  "loci": 200,
+  "haplotypes_per_population": 12,
+  "model_variants": [
+    "SC_1M_1N",
+    "SC_1M_2N",
+    "SC_2M_1N",
+    "SC_2M_2N",
+    "AM_1M_1N",
+    "AM_1M_2N",
+    "AM_2M_1N",
+    "AM_2M_2N",
+    "IM_1M_1N",
+    "IM_1M_2N",
+    "IM_2M_1N",
+    "IM_2M_2N",
+    "SI_1N",
+    "SI_2N"
+  ],
+  "multilocus_per_batch": 250,
+  "batches_per_variant": 2,
+  "max_workers": 4,
+  "random_forest_trees": 250,
+  "pilot_only": true,
+  "simulated_AM_migration_ceases_generations_ago": 12000,
+  "simulated_split_generations_ago": 25000,
+  "note": "Reduced training budget. DILS version-specific prior boundaries must be checked before parameter-recovery interpretation. Not a calibrated demographic inference."
+}

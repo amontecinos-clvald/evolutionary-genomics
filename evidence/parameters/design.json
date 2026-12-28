@@ -1,0 +1,18 @@
+{
+  "synthetic": true,
+  "models": [
+    "AM_1M_1N",
+    "AM_2M_2N"
+  ],
+  "simulations_per_model": 500,
+  "trees": 250,
+  "threads": 2,
+  "Nref": 25000,
+  "truth": {
+    "N1": 10000,
+    "N2": 10000,
+    "Na": 10000,
+    "Tsplit": 25000,
+    "Tam": 12000
+  }
+}

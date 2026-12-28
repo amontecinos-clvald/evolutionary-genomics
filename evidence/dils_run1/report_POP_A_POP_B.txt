@@ -1,0 +1,64 @@
+
+#####
+
+MODEL COMPARISON #1: migration versus isolation
+#confusion matrix:
+isolation	migration	class.error
+isolation	2720	280	0.0933333333333333
+migration	153	3847	0.03825
+
+#best model: isolation
+#proba best model: 0.8628
+
+#votes:
+isolation	204
+migration	46
+
+#####
+
+MODEL COMPARISON #2: AM versus SI
+#confusion matrix:
+AM	SI	class.error
+AM	1828	172	0.086
+SI	771	229	0.771
+
+#best model: AM
+#proba best model: 0.759533333333333
+
+#votes:
+AM	195
+SI	55
+
+#####
+
+MODEL COMPARISON #3: Nhomo versus Nhetero
+#confusion matrix:
+Nhetero	Nhomo	class.error
+Nhetero	1166	334	0.222666666666667
+Nhomo	154	1346	0.102666666666667
+
+#best model: Nhetero
+#proba best model: 0.8488
+
+#votes:
+Nhetero	194
+Nhomo	56
+
+#####
+
+MODEL COMPARISON #4: within AM
+#confusion matrix:
+AM_1M_1N	AM_1M_2N	AM_2M_1N	AM_2M_2N	class.error
+AM_1M_1N	240	21	205	34	0.52
+AM_1M_2N	42	265	65	128	0.47
+AM_2M_1N	219	16	235	30	0.53
+AM_2M_2N	57	168	43	232	0.536
+
+#best model: AM_2M_2N
+#proba best model: 0.516733333333333
+
+#votes:
+AM_1M_1N	23
+AM_1M_2N	104
+AM_2M_1N	14
+AM_2M_2N	109

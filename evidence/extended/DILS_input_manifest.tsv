@@ -1,0 +1,5 @@
+model	loci	bp_per_locus	diploids_A	diploids_B	fasta_records	variant_sites_sum	split_generations	migration_rate_when_active	migration_change_generations
+SI	200	1000	6	6	4800	537	25000	0	NA
+IM	200	1000	6	6	4800	463	25000	0.0001	NA
+AM	200	1000	6	6	4800	527	25000	0.0001	12000
+SC	200	1000	6	6	4800	534	25000	0.0001	6000

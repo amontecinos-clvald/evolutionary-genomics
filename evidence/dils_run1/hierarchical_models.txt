@@ -1,0 +1,3 @@
+migration versus isolation	AM versus SI	N-homo versus N-hetero
+isolation	AM	Nhetero
+0.8628	0.759533333333333	0.8488

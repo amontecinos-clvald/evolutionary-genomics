@@ -1,0 +1,1 @@
+Independent conditional ABC-RF regression using DILS reference simulations. 250 trees, 500 rows per variant before finite filtering. No neural network, second-round posterior simulation or GOF. Estimates are exploratory, not validated parameter recovery. The generating scenario has homogeneous Ne and migration; the selected variant assumes heterogeneity.
